@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Pin de ubicación con un auto, dentro de la zona segura del ícono adaptable -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#F4A259"
+        android:pathData="M54,84C40,68 32,59 32,48a22,22 0 1,1 44,0C76,59 68,68 54,84z" />
+    <group
+        android:scaleX="1.35"
+        android:scaleY="1.35"
+        android:translateX="37.8"
+        android:translateY="31">
+        <path
+            android:fillColor="#0F4C5C"
+            android:fillType="evenOdd"
+            android:pathData="M2,16v-4q0,-1.5 1.5,-1.8l1.7,-0.4l2.2,-3.6q0.6,-1 1.8,-1h5.4q1.1,0 1.8,0.9l2.8,3.7l1.6,0.4q1.2,0.4 1.2,1.8v4zM8.8,7l-1.7,3h4.1v-3zM12.8,7v3h4.2l-2.2,-3z" />
+        <path
+            android:fillColor="#12181B"
+            android:pathData="M4.8,16.5a2.2,2.2 0 1,0 4.4,0a2.2,2.2 0 1,0 -4.4,0zM14.8,16.5a2.2,2.2 0 1,0 4.4,0a2.2,2.2 0 1,0 -4.4,0z" />
+    </group>
+</vector>

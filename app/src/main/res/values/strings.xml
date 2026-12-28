@@ -1,0 +1,44 @@
+<resources>
+    <string name="app_name">Mi viaje</string>
+    <string name="bienvenida">Reconocimiento a los conductores destacados</string>
+    <string name="desc_portada">Auto de transporte privado con un pasajero</string>
+
+    <!-- Menú inicial y títulos de cada ventana -->
+    <string name="menu_animacion">Ver animación</string>
+    <string name="menu_video">Ver video</string>
+    <string name="menu_conductores">Conductores destacados</string>
+    <string name="menu_captura">Capturar foto</string>
+    <string name="menu_grafico">Gráfico de viajes</string>
+    <string name="titulo_animacion">Animación</string>
+    <string name="titulo_video">Video</string>
+    <string name="titulo_conductores">Conductores destacados</string>
+    <string name="titulo_captura">Capturar foto</string>
+    <string name="titulo_grafico">Viajes del mes</string>
+
+    <!-- Animación -->
+    <string name="texto_animacion">Un viaje en curso con Mi viaje. Toca el auto para detenerlo o ponerlo en marcha.</string>
+    <string name="iniciar">Iniciar animación</string>
+    <string name="detener">Detener animación</string>
+    <string name="bocina">Tocar bocina</string>
+
+    <!-- Video -->
+    <string name="texto_video">Así funciona el servicio de transporte privado. Toca el video para ver los controles.</string>
+    <string name="error_video">No se pudo reproducir el video</string>
+
+    <!-- Conductores y captura -->
+    <string name="texto_conductores">Toca un conductor para actualizar su foto con la cámara.</string>
+    <string name="viajes_mes">%1$d viajes en el mes</string>
+    <string name="desc_foto">Foto de %1$s</string>
+    <string name="elige_conductor">Conductor destacado</string>
+    <string name="tomar_foto">Tomar foto</string>
+    <string name="estado_sin_foto">Imagen de referencia. Aún no se ha tomado una foto con la cámara.</string>
+    <string name="estado_con_foto">Foto tomada con la cámara y guardada en %1$s</string>
+    <string name="foto_guardada">Foto guardada</string>
+    <string name="foto_cancelada">Captura cancelada</string>
+    <string name="error_guardar">No se pudo preparar el archivo de la foto</string>
+    <string name="sin_camara">Este teléfono no tiene una app de cámara</string>
+
+    <!-- Gráfico -->
+    <string name="grafico_mes">Conductores con más viajes en %1$s</string>
+    <string name="serie_viajes">Viajes</string>
+</resources>

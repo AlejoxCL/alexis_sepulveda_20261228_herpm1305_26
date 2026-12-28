@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/fondo"
+    android:orientation="vertical"
+    tools:context=".GraficoActivity">
+
+    <com.google.android.material.appbar.MaterialToolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/petroleo"
+        android:minHeight="?attr/actionBarSize"
+        app:navigationIconTint="@color/blanco"
+        app:titleTextColor="@color/blanco" />
+
+    <TextView
+        android:id="@+id/tvTituloGrafico"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textColor="@color/texto"
+        android:textSize="18sp"
+        android:padding="20dp"
+        android:textStyle="bold" />
+
+    <com.github.mikephil.charting.charts.HorizontalBarChart
+        android:id="@+id/graficoViajes"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginBottom="16dp"
+        android:layout_weight="1" />
+</LinearLayout>

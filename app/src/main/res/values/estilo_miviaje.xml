@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="petroleo">#0F4C5C</color>
+    <color name="naranja">#F4A259</color>
+    <color name="fondo">#F7F5F0</color>
+    <color name="texto">#1E2A2E</color>
+    <color name="blanco">#FFFFFF</color>
+
+    <!-- Tema sin ActionBar: la barra superior es la MaterialToolbar de cada layout -->
+    <style name="Theme.MiViaje" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/petroleo</item>
+        <item name="colorOnPrimary">@color/blanco</item>
+    </style>
+
+    <!-- Botones del menú inicial -->
+    <style name="BotonMenu" parent="Widget.Material3.Button">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">64dp</item>
+        <item name="android:layout_marginBottom">8dp</item>
+        <item name="android:gravity">start|center_vertical</item>
+        <item name="android:textSize">17sp</item>
+        <item name="iconSize">28dp</item>
+        <item name="iconPadding">16dp</item>
+        <item name="cornerRadius">14dp</item>
+    </style>
+
+    <!-- Recorte circular para la foto del listado -->
+    <style name="FotoRedonda" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">50%</item>
+    </style>
+</resources>
